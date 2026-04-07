@@ -64,6 +64,5 @@ In this project, I built an integrated system that combines advanced forecasting
 - **MongoDB** (for data storage)
 - **Oanda API Access** (or another trading API of your choice)
 
-## COSTS MONEY TO RUN BUT IF YOU WANT HELP RUNNING THIS PROJECT PLEASE LET ME KNOW @nicolosicielo@gmail.com
 
 
